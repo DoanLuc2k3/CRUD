@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Ngay1_LamQuen/1.0.0": {
+        "runtime": {
+          "Ngay1_LamQuen.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ngay1_LamQuen/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

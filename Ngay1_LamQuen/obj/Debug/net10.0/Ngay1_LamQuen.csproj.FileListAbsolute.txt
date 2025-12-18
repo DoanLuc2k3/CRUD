@@ -1,0 +1,14 @@
+F:\HocDotNet\Ngay1_LamQuen\bin\Debug\net10.0\Ngay1_LamQuen.exe
+F:\HocDotNet\Ngay1_LamQuen\bin\Debug\net10.0\Ngay1_LamQuen.deps.json
+F:\HocDotNet\Ngay1_LamQuen\bin\Debug\net10.0\Ngay1_LamQuen.runtimeconfig.json
+F:\HocDotNet\Ngay1_LamQuen\bin\Debug\net10.0\Ngay1_LamQuen.dll
+F:\HocDotNet\Ngay1_LamQuen\bin\Debug\net10.0\Ngay1_LamQuen.pdb
+F:\HocDotNet\Ngay1_LamQuen\obj\Debug\net10.0\Ngay1_LamQuen.GeneratedMSBuildEditorConfig.editorconfig
+F:\HocDotNet\Ngay1_LamQuen\obj\Debug\net10.0\Ngay1_LamQuen.AssemblyInfoInputs.cache
+F:\HocDotNet\Ngay1_LamQuen\obj\Debug\net10.0\Ngay1_LamQuen.AssemblyInfo.cs
+F:\HocDotNet\Ngay1_LamQuen\obj\Debug\net10.0\Ngay1_LamQuen.csproj.CoreCompileInputs.cache
+F:\HocDotNet\Ngay1_LamQuen\obj\Debug\net10.0\Ngay1_LamQuen.dll
+F:\HocDotNet\Ngay1_LamQuen\obj\Debug\net10.0\refint\Ngay1_LamQuen.dll
+F:\HocDotNet\Ngay1_LamQuen\obj\Debug\net10.0\Ngay1_LamQuen.pdb
+F:\HocDotNet\Ngay1_LamQuen\obj\Debug\net10.0\Ngay1_LamQuen.genruntimeconfig.cache
+F:\HocDotNet\Ngay1_LamQuen\obj\Debug\net10.0\ref\Ngay1_LamQuen.dll

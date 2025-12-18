@@ -1,0 +1,14 @@
+F:\HocDotNet\Ngay2_OOP\obj\Debug\net10.0\Ngay2_OOP.GeneratedMSBuildEditorConfig.editorconfig
+F:\HocDotNet\Ngay2_OOP\obj\Debug\net10.0\Ngay2_OOP.AssemblyInfoInputs.cache
+F:\HocDotNet\Ngay2_OOP\obj\Debug\net10.0\Ngay2_OOP.AssemblyInfo.cs
+F:\HocDotNet\Ngay2_OOP\obj\Debug\net10.0\Ngay2_OOP.csproj.CoreCompileInputs.cache
+F:\HocDotNet\Ngay2_OOP\bin\Debug\net10.0\Ngay2_OOP.exe
+F:\HocDotNet\Ngay2_OOP\bin\Debug\net10.0\Ngay2_OOP.deps.json
+F:\HocDotNet\Ngay2_OOP\bin\Debug\net10.0\Ngay2_OOP.runtimeconfig.json
+F:\HocDotNet\Ngay2_OOP\bin\Debug\net10.0\Ngay2_OOP.dll
+F:\HocDotNet\Ngay2_OOP\bin\Debug\net10.0\Ngay2_OOP.pdb
+F:\HocDotNet\Ngay2_OOP\obj\Debug\net10.0\Ngay2_OOP.dll
+F:\HocDotNet\Ngay2_OOP\obj\Debug\net10.0\refint\Ngay2_OOP.dll
+F:\HocDotNet\Ngay2_OOP\obj\Debug\net10.0\Ngay2_OOP.pdb
+F:\HocDotNet\Ngay2_OOP\obj\Debug\net10.0\Ngay2_OOP.genruntimeconfig.cache
+F:\HocDotNet\Ngay2_OOP\obj\Debug\net10.0\ref\Ngay2_OOP.dll

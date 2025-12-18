@@ -1,0 +1,19 @@
+@{
+    ViewData["Title"] = "Product List";
+}
+<div class="text-center">
+    <h1 class="display-4">
+        Danh sách sản phẩm
+    </h1>
+    <h3 style="color: aqua;">@ViewBag.ThongBao</h3>
+    <p>Xin chào <strong>@ViewBag.NguoiDung</strong></p><hr>
+    <button class="btn btn-primary">Thêm mới sản phẩm</button><hr>
+    <h4>Sản phẩm có trong kho</h4>
+    <ul>
+        @foreach (var item in ViewBag.DanhsachSanPham){
+            <li>@item</li>
+
+        }
+    </ul>
+
+</div>
